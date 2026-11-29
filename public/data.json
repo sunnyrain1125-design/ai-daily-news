@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T21:42:48.037Z",
-  "generatedAtLocal": "2026年11月29日 星期日 清晨5:42:48",
+  "generatedAt": "2026-11-29T02:41:29.288Z",
+  "generatedAtLocal": "2026年11月29日 星期日 上午10:41:29",
   "last24hWindow": "近期與最新發展",
-  "headline": "AI 巨頭週報：OpenAI 模型突破、Anthropic 上市動態與 Meta AI 應用拓展",
-  "summary": "本週 AI 領域動態頻繁，OpenAI 發布多項研究與模型更新，從蛋白質設計到行星探索，並與思科推出安全解決方案；Anthropic 在那斯達克上市後股價經歷波動，反映市場對 AI 估值的謹慎態度；Meta 則在英國推出其 Muse 個人 AI 助理，積極拓展消費者 AI 應用市場。",
+  "headline": "AI 巨頭激戰：OpenAI 聯手思科深耕資安，Anthropic 回應模型爭議，Google Gemini 強化應用，Meta AI 面臨數據政策挑戰",
+  "summary": "近期，AI 領域四大巨頭 OpenAI、Anthropic、Google Gemini 及 Meta AI 動作頻頻。OpenAI 在資安合作、藥物化學及基礎研究方面取得進展，並在 ChatGPT 推出新模型。Anthropic 澄清 Claude 模型缺陷指控，同時兩家公司均在數學和密碼學領域被指出有重大突破。Google Gemini 持續拓展跨平台應用與新功能，而 Meta AI 則因訓練數據條款引發出版商擔憂後緊急暫停。這些發展顯示 AI 技術正快速融入各產業，同時也面臨技術應用、倫理規範及市場競爭的挑戰。",
   "topStories": [],
   "focusStories": {
     "technicalFocus": null,
