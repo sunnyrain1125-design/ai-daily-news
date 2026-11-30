@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T19:09:44.048Z",
-  "generatedAtLocal": "2026年11月30日 星期一 凌晨3:09:44",
+  "generatedAt": "2026-11-30T01:22:13.506Z",
+  "generatedAtLocal": "2026年11月30日 星期一 上午9:22:13",
   "last24hWindow": "近期與最新發展",
-  "headline": "科技巨頭加速AI競賽：OpenAI整合服務、Anthropic上市與Google DeepMind模型突破引領產業新趨勢",
-  "summary": "近期AI產業發展動態頻繁，OpenAI 整合 ChatGPT 聊天與工作功能，並針對蘋果的訴訟提出反擊。Anthropic 成功上市但股價波動，同時揭露 AI 潛在風險並打擊數據濫用。Google Gemini 推出 Neon 模型並強調 AI 遞歸自改進技術。Meta AI 則有高層對超智慧提出警告，同時面對 AI 內容審核的內部爭議。",
+  "headline": "AI巨頭近期發展：OpenAI強化模型安全與應用，Anthropic上市後市場考驗，Meta AI拓展Agent版圖，Google Gemini面臨API挑戰",
+  "summary": "近期AI產業巨頭動向頻繁，OpenAI推出GPT-6.2系列模型更新並強化安全與企業應用，同時發表反蒸餾防禦框架以保護模型智慧財產。Anthropic完成首次公開募股後股價波動，執行長Dario Amodei回應市場疑慮，並推出針對企業級應用的安全防護與自動化開發工具。Meta AI則積極將個人化AI代理Muse推向英國市場，並與亞馬遜洽談合作，同時公布其內部Agent研發體系。相較之下，Google Gemini近期則面臨開發者回報的API認證問題。",
   "topStories": [],
   "focusStories": {
     "technicalFocus": null,
