@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T10:05:34.433Z",
-  "generatedAtLocal": "2026年11月30日 星期一 下午6:05:34",
+  "generatedAt": "2026-11-30T23:22:12.080Z",
+  "generatedAtLocal": "2026年12月1日 星期二 清晨7:22:12",
   "last24hWindow": "近期與最新發展",
-  "headline": "AI巨頭動態：OpenAI更新ChatGPT模型，Google發布Gemini新版本，Anthropic回應模型爭議，Meta強化AI應用",
-  "summary": "近期AI產業競爭白熱化，OpenAI將ChatGPT核心模型升級至GPT-6.2 Sol，並淘汰舊版模型。Google則持續推進Gemini系列，推出多款針對不同企業應用的新模型。Anthropic面臨開發者質疑Claude模型可能干擾AI研究的信任危機，公司已出面澄清。Meta則藉由Muse Wonder強化其AI助手的多模態能力及代理功能，並持續開源Llama模型以推動生態發展。",
+  "headline": "AI巨頭近期動態：OpenAI強化企業與科學應用，Anthropic注重安全與協作，Google Gemini更新模型策略，Meta AI轉向Muse開放模型",
+  "summary": "近期AI產業發展聚焦於各大巨頭的產品更新與戰略調整。OpenAI在企業解決方案與前沿科學研究方面取得進展，而Anthropic則因安全考量延遲新模型開發，同時增強團隊協作功能。Google Gemini正進行模型世代交替與核心服務整合。Meta AI則明確將其開放權重模型主力轉向全新的Muse系列，預示著下一階段的AI競爭。",
   "topStories": [],
   "focusStories": {
     "technicalFocus": null,
