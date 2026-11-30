@@ -1,6 +1,15 @@
 {
-  "latest": "2026-11-30T09-22-13",
+  "latest": "2026-11-30T18-05-34",
   "items": [
+    {
+      "id": "2026-11-30T18-05-34",
+      "date": "2026-11-30",
+      "label": "2026年11月30日 星期一 下午6:05:34",
+      "path": "./history/2026-11-30T18-05-34.json",
+      "headline": "AI巨頭動態：OpenAI更新ChatGPT模型，Google發布Gemini新版本，Anthropic回應模型爭議，Meta強化AI應用",
+      "generatedAt": "2026-11-30T10:05:34.433Z",
+      "generatedAtLocal": "2026年11月30日 星期一 下午6:05:34"
+    },
     {
       "id": "2026-11-30T09-22-13",
       "date": "2026-11-30",
